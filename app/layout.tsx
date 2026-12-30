@@ -24,11 +24,11 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Mayur Jogade — Software Developer",
   description:
-    "Portfolio of Mayur Jogade — a CS student who builds full-stack web applications with React, Node.js, and TypeScript.",
+    "Portfolio of Mayur Jogade — a software developer focused on backend and AI systems, building with Python, FastAPI, Postgres, and Node.js.",
   openGraph: {
     title: "Mayur Jogade — Software Developer",
     description:
-      "Portfolio of Mayur Jogade — a CS student who builds full-stack web applications with React, Node.js, and TypeScript.",
+      "Portfolio of Mayur Jogade — a software developer focused on backend and AI systems, building with Python, FastAPI, Postgres, and Node.js.",
     url: "https://mayurjogade.dev",
     siteName: "Mayur Jogade",
     locale: "en_US",

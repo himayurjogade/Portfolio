@@ -21,6 +21,7 @@ import { useTheme } from "next-themes";
 /* Navigation links — add or remove items here */
 const navLinks = [
   { label: "About", href: "#about" },
+  { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
   { label: "Skills", href: "#skills" },
 ];

@@ -47,16 +47,17 @@ export default function About() {
           {/* ---- Bio text from resume summary ---- */}
           <div className="space-y-4">
             <p className="text-base md:text-lg leading-relaxed text-foreground/80">
-              I&apos;m a 3rd-year Computer Science student at Pimpri Chinchwad
-              College of Engineering, Pune. I like building things that actually
-              work and look good — whether it&apos;s a full-stack web app or a
-              clean Figma prototype.
+              I&apos;m a final-year Computer Engineering student at Pimpri
+              Chinchwad College of Engineering, Pune, graduating in May 2027. I
+              work mostly on backends and AI systems — FastAPI services,
+              Postgres and pgvector, LLM pipelines, and the occasional
+              distributed system.
             </p>
             <p className="text-base md:text-lg leading-relaxed text-foreground/80">
-              I pick up new tech fast, care about clean code and good UX, and
-              I&apos;m always working on something. Currently grinding DSA and
-              shipping MERN stack projects. Looking for a software engineering
-              internship where I can contribute, learn, and grow.
+              I care about code that holds up under real conditions: fallback
+              parsers so one bad file never blocks a run, tests that pin down
+              the bug you just fixed, native results verified bit-exact against
+              a reference. Open to full-time software engineering roles.
             </p>
           </div>
         </div>

@@ -27,7 +27,7 @@ const socialLinks = [
   },
   {
     label: "GitHub",
-    href: "https://github.com/0001-m",
+    href: "https://github.com/himayurjogade",
     /* GitHub icon */
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -77,15 +77,15 @@ export default function Hero() {
 
         {/* ---- Role description ---- */}
         <p className="mt-4 text-base md:text-lg text-accent/90 font-medium">
-          Full-Stack Developer · CS Student
+          Backend &amp; AI Systems · Software Engineer
         </p>
 
         {/* ---- Short bio from resume summary ---- */}
         <p className="mt-6 text-base md:text-lg leading-relaxed text-foreground/80 max-w-2xl">
-          I like building things that actually work and look good. I pick up new
-          tech fast, care about clean code and good UX, and I&apos;m always
-          working on something. Currently grinding DSA and shipping MERN stack
-          projects.
+          Software developer focused on backend and AI systems. Currently
+          building LLM-backed document pipelines as an intern, and contributing
+          native C and JavaScript routines to stdlib. Graduating May 2027 and
+          open to full-time software engineering roles.
         </p>
 
         {/* ---- Social links ---- */}

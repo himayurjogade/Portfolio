@@ -67,7 +67,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             rel="noopener noreferrer"
             className="text-sm font-medium text-accent hover:underline"
           >
-            Live ↗
+            {project.liveLabel ?? "Live"} ↗
           </a>
         )}
       </div>
